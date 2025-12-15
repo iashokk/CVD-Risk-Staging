@@ -1,0 +1,33 @@
+{
+  "patient_id": "P-00012",
+  "timestamp": "2025-12-15T17:30:00+05:30",
+  "patient_demographics": {
+    "age": 52,
+    "sex": "M",
+    "height_cm": 171,
+    "weight_kg": 83,
+    "smoker": true,
+    "family_history_cvd": true
+  },
+  "clinical_data": {
+    "systolic_bp": 148,
+    "diastolic_bp": 92,
+    "resting_heart_rate": 86,
+    "diabetes": false,
+    "hypertension_medication": false,
+    "physical_activity_mins_per_week": 60
+  },
+  "biomarkers": {
+    "total_cholesterol_mg_dl": 228,
+    "ldl_mg_dl": 154,
+    "hdl_mg_dl": 38,
+    "triglycerides_mg_dl": 210,
+    "hba1c_percent": 5.9,
+    "crp_mg_l": 4.2
+  },
+  "derived_metrics": {
+    "bmi": 28.4,
+    "pulse_pressure": 56,
+    "chol_hdl_ratio": 6.0
+  }
+}

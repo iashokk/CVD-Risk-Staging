@@ -1,0 +1,56 @@
+# ================================
+# Python
+# ================================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# ================================
+# Streamlit
+# ================================
+.streamlit/secrets.toml
+.streamlit/config.toml
+
+# ================================
+# Jupyter / Notebooks (if any)
+# ================================
+.ipynb_checkpoints/
+
+# ================================
+# OS / Editor files
+# ================================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ================================
+# Logs & temp files
+# ================================
+*.log
+*.tmp
+*.bak
+
+
+
+# ⚠️ If you want to COMMIT sample JSON,
+# comment the line above (*.json)
+
+# ================================
+# Build / cache
+# ================================
+build/
+dist/
+*.egg-info/
+
+# ================================
+# Environment variables
+# ================================
+.env
+.env.*
